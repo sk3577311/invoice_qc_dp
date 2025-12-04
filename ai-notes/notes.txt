@@ -1,0 +1,1 @@
+AI usage notes: ChatGPT assisted with regex and scaffolding; manual corrections applied.
